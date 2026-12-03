@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Самые странные изобретения человека</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+<div class="bg"></div>
+<svg class="gears" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+ <g class="gear" style="transform-origin:150px 200px"><circle cx="150" cy="200" r="90" stroke-dasharray="28 12"/><circle cx="150" cy="200" r="40"/></g>
+ <g class="gear" style="transform-origin:880px 640px;animation-direction:reverse"><circle cx="880" cy="640" r="130" stroke-dasharray="36 14"/><circle cx="880" cy="640" r="55"/></g>
+ <g class="gear" style="transform-origin:260px 860px"><circle cx="260" cy="860" r="70" stroke-dasharray="22 10"/><circle cx="260" cy="860" r="28"/></g>
+</svg>
+<header>
+ <div class="hero">
+  <svg class="bulb" viewBox="0 0 120 120" aria-hidden="true">
+   <g class="glow"><circle cx="60" cy="50" r="34" fill="#ffd23f" opacity=".25"/><path d="M60 18a27 27 0 0 0-15 49c4 3 5 7 5 11h20c0-4 1-8 5-11A27 27 0 0 0 60 18z" fill="#ffd23f"/></g>
+   <rect x="48" y="80" width="24" height="7" rx="3" fill="#f3eedd"/><rect x="50" y="90" width="20" height="7" rx="3" fill="#f3eedd"/>
+   <path d="M52 52l8 12 8-12" fill="none" stroke="#8a5a00" stroke-width="3" stroke-linecap="round"/>
+  </svg>
+  <h1>Самые странные изобретения человека</h1>
+  <p class="lead">Голубиные ракеты, бомбы с летучими мышами и музыка без прикосновений. Всё это было придумано всерьёз.</p>
+  <a class="btn" href="#list">Смотреть изобретения</a>
+ </div>
+</header>
+
+<main id="list">
+ <h2>Семь чертежей, которые удивили мир</h2>
+ <div class="grid" style="margin-top:26px">
+
+ <!-- 5 Тесла -->
+ <article class="card">
+  <div class="stage">
+   <svg class="inv" viewBox="0 0 220 150" role="img" aria-label="Дрожащее здание рядом с осциллятором Теслы">
+    <circle class="wave" cx="46" cy="116" r="34"/><circle class="wave" cx="46" cy="116" r="34"/><circle class="wave" cx="46" cy="116" r="34"/>
+    <rect x="30" y="104" width="22" height="26" rx="3" fill="#8a5a2b" stroke="#f3eedd" stroke-width="2"/><path d="M34 104V94h14v10" stroke="#ffd23f" stroke-width="3" fill="none"/>
+    <g class="shake"><path d="M105 42l40-22 40 22z" fill="#f3eedd"/><rect x="110" y="42" width="70" height="88" fill="#1b3f66" stroke="#f3eedd" stroke-width="2"/>
+     <path d="M122 56h12v12h-12zM148 56h12v12h-12zM122 84h12v12h-12zM148 84h12v12h-12z" fill="#ffd23f"/><rect x="138" y="108" width="14" height="22" fill="#f3eedd"/></g>
+    <path d="M0 130h220" stroke="#f3eedd" stroke-width="2"/><path d="M100 130l8 8-6 6" stroke="#f3eedd" stroke-width="2" fill="none"/>
+   </svg>
+  </div>
+  <div class="who">
+   <svg viewBox="0 0 100 100" role="img" aria-label="Портрет Николы Теслы (рисунок)">
+    <path d="M10 100c0-24 18-34 40-34s40 10 40 34z" fill="#222a36"/><path d="M42 66l8 14 8-14z" fill="#f3eedd"/>
+    <ellipse cx="50" cy="42" rx="17" ry="24" fill="#f4c9a0"/><path d="M32 36c0-24 36-24 36 0-6-10-14-12-18-12s-12 2-18 12z" fill="#15110d"/>
+    <circle cx="44" cy="42" r="2" fill="#222"/><circle cx="56" cy="42" r="2" fill="#222"/><path d="M42 54h16" stroke="#15110d" stroke-width="3" stroke-linecap="round"/>
+   </svg>
+   <div><b>Никола Тесла</b><span>США, 1898 год</span></div>
+  </div>
+  <h3>Машина землетрясений</h3>
+  <p>Небольшой механический вибратор, который, по словам Теслы, мог раскачать целое здание, если попасть в его собственную частоту колебаний.</p>
+  <div class="more"><p>Тесла рассказывал, что во время опыта в Нью-Йорке задрожали соседние дома и ему пришлось разбить прибор молотком. Историки считают, что история приукрашена.</p></div>
+  <button class="tg" aria-expanded="false">Интересный факт</button>
+ </article>
+
+ <!-- 6 Фотофон -->
+ <article class="card">
+  <div class="stage">
+   <svg class="inv" viewBox="0 0 220 150" role="img" aria-label="Фотофон: звук передаётся лучом света">
+    <circle cx="38" cy="34" r="16" fill="#ffd23f"/><path d="M38 8v8M38 52v8M12 34h8M56 34h8M20 16l6 6M56 46l6 6M20 52l6-6M56 22l6-6" stroke="#ffd23f" stroke-width="3"/>
+    <polygon class="beam" points="62,84 168,92 168,106 62,92" fill="#ffd23f"/>
+    <path d="M46 74l22 10-4 12-22-10z" fill="#f3eedd"/><path d="M54 96v34" stroke="#f3eedd" stroke-width="4"/>
+    <path d="M176 76q-22 24 0 48" stroke="#f3eedd" stroke-width="5" fill="none"/><path d="M180 100h22v30h-22z" fill="#8a5a2b" stroke="#f3eedd" stroke-width="2"/>
+    <g class="batg"><text x="196" y="84" fill="#ffd23f" font-size="22">♪</text></g>
+    <path d="M0 130h220" stroke="#f3eedd" stroke-width="2"/>
+   </svg>
+  </div>
+  <div class="who">
+   <svg viewBox="0 0 100 100" role="img" aria-label="Портрет Александра Белла (рисунок)">
+    <path d="M10 100c0-24 18-34 40-34s40 10 40 34z" fill="#3b3b4a"/>
+    <ellipse cx="50" cy="40" rx="18" ry="22" fill="#f4c9a0"/><path d="M30 40c0 30 40 30 40 0 0 12-8 22-20 22s-20-10-20-22z" fill="#e9e9ee"/><path d="M31 34c0-20 38-20 38 0-6-8-12-10-19-10s-13 2-19 10z" fill="#e9e9ee"/>
+    <circle cx="43" cy="40" r="2" fill="#222"/><circle cx="57" cy="40" r="2" fill="#222"/>
+   </svg>
+   <div><b>Александр Белл</b><span>США, 1880 год</span></div>
+  </div>
+  <h3>Фотофон</h3>
+  <p>Прибор, который передавал голос лучом света. Солнечный луч отражался от дрожащего зеркала, а приёмник превращал его снова в звук.</p>
+  <div class="more"><p>Белл первым передал речь таким способом на расстояние около 200 метров и считал фотофон лучшим своим изобретением. Именно на этой идее потом выросла оптоволоконная связь.</p></div>
+  <button class="tg" aria-expanded="false">Интересный факт</button>
+ </article>
+
+ <!-- 7 Пылесос -->
+ <article class="card">
+  <div class="stage">
+   <svg class="inv" viewBox="0 0 220 150" role="img" aria-label="Конный пылесос со шлангом в окно">
+    <rect x="156" y="16" width="64" height="114" fill="#1b3f66" stroke="#f3eedd" stroke-width="2"/><rect x="168" y="52" width="30" height="30" fill="#ffd23f" opacity=".6"/>
+    <path d="M118 90C146 90 132 68 170 68" stroke="#f3eedd" stroke-width="5" fill="none"/>
+    <circle class="fuse" cx="152" cy="62" r="3" fill="#f3eedd"/><circle class="fuse" cx="145" cy="72" r="2.5" fill="#f3eedd"/>
+    <g class="batg"><ellipse cx="30" cy="86" rx="18" ry="11" fill="#8a5a2b"/><path d="M40 80l8-18 8 6-10 18z" fill="#8a5a2b"/><circle cx="50" cy="62" r="7" fill="#8a5a2b"/><path d="M20 94v22M38 94v22" stroke="#8a5a2b" stroke-width="4"/></g>
+    <rect x="64" y="68" width="54" height="40" rx="4" fill="#c0392b" stroke="#f3eedd" stroke-width="2"/><path d="M74 68V56h10v12" stroke="#f3eedd" stroke-width="3" fill="none"/>
+    <g class="wheel"><circle cx="78" cy="114" r="12" fill="none" stroke="#f3eedd" stroke-width="3"/><path d="M66 114h24M78 102v24" stroke="#f3eedd" stroke-width="2"/></g>
+    <g class="wheel"><circle cx="108" cy="114" r="12" fill="none" stroke="#f3eedd" stroke-width="3"/><path d="M96 114h24M108 102v24" stroke="#f3eedd" stroke-width="2"/></g>
+    <path d="M0 130h220" stroke="#f3eedd" stroke-width="2"/>
+   </svg>
+  </div>
+  <div class="who">
+   <svg viewBox="0 0 100 100" role="img" aria-label="Портрет Хьюберта Бута (рисунок)">
+    <path d="M10 100c0-24 18-34 40-34s40 10 40 34z" fill="#4a3b30"/><path d="M42 66l8 12 8-12z" fill="#f3eedd"/>
+    <ellipse cx="50" cy="46" rx="18" ry="22" fill="#f4c9a0"/><path d="M26 34h48v-4c0-14-10-20-24-20s-24 6-24 20z" fill="#1f1f1f"/><rect x="22" y="32" width="56" height="6" rx="3" fill="#111"/>
+    <circle cx="43" cy="46" r="2" fill="#222"/><circle cx="57" cy="46" r="2" fill="#222"/><path d="M40 57q10 4 20 0" stroke="#3a2a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+   </svg>
+   <div><b>Хьюберт Бут</b><span>Англия, 1901 год</span></div>
+  </div>
+  <h3>Конный пылесос</h3>
+  <p>Первый пылесос был размером с повозку. Его возили на лошадях по улицам, ставили у дома и тянули шланги прямо в окна.</p>
+  <div class="more"><p>Машину прозвали «Пыхтящий Билли». Бут показал идею, высосав пыль со стула в театре, и вскоре его фирма чистила даже дворцы.</p></div>
+  <button class="tg" aria-expanded="false">Интересный факт</button>
+ </article>
+
+</div>
+ <div class="grid">
+ <!-- 1 Theremin -->
+ <article class="card">
+  <div class="stage">
+   <svg class="inv" viewBox="0 0 220 150" role="img" aria-label="Терменвокс с анимированными звуковыми волнами">
+    <rect x="30" y="95" width="130" height="38" rx="6" fill="#8a5a2b" stroke="#f3eedd" stroke-width="2"/>
+    <circle cx="55" cy="114" r="7" fill="#f3eedd"/><circle cx="85" cy="114" r="7" fill="#f3eedd"/>
+    <rect x="170" y="20" width="5" height="105" fill="#f3eedd"/>
+    <path d="M30 100V70a22 22 0 0 1 44 0" fill="none" stroke="#f3eedd" stroke-width="4"/>
+    <circle class="wave" cx="175" cy="60" r="40"/><circle class="wave" cx="175" cy="60" r="40"/><circle class="wave" cx="175" cy="60" r="40"/>
+    <g class="hand"><path d="M100 36c0-6 8-6 8 0v14h4V30c0-6 8-6 8 0v20h4V34c0-6 8-6 8 0v34c0 14-8 22-20 22s-12-8-12-8l-8-14c-3-6 4-9 8-4z" fill="#f4c9a0"/></g>
+   </svg>
+  </div>
+  <div class="who">
+   <svg viewBox="0 0 100 100" role="img" aria-label="Портрет Льва Термена (рисунок)">
+    <path d="M10 100c0-24 18-34 40-34s40 10 40 34z" fill="#2c3e55"/><path d="M42 66l8 14 8-14z" fill="#f3eedd"/><path d="M48 76h4l2 14h-8z" fill="#c0392b"/>
+    <ellipse cx="50" cy="42" rx="19" ry="23" fill="#f4c9a0"/><path d="M30 38c0-22 40-26 40 0-4-10-12-14-20-14s-16 4-20 14z" fill="#2b2118"/>
+    <circle cx="43" cy="42" r="2" fill="#222"/><circle cx="57" cy="42" r="2" fill="#222"/><path d="M42 56h16" stroke="#7a4a3a" stroke-width="2" stroke-linecap="round"/>
+   </svg>
+   <div><b>Лев Термен</b><span>СССР, 1920 год</span></div>
+  </div>
+  <h3>Терменвокс</h3>
+  <p>Музыкальный инструмент, на котором играют, не касаясь его. Руки двигаются в воздухе рядом с антеннами, а электричество превращает движение в звук.</p>
+  <div class="more"><p>Термен показывал его Ленину, и тот, по рассказам, сам попробовал играть. Позже инструмент звучал в фильмах и в музыке 1960-х.</p></div>
+  <button class="tg" aria-expanded="false">Интересный факт</button>
+ </article>
+
+ <!-- 2 Pigeon -->
+ <article class="card">
+  <div class="stage">
+   <svg class="inv" viewBox="0 0 220 150" role="img" aria-label="Голубь клюёт мишень внутри ракеты">
+    <path d="M10 20h130c40 0 70 20 70 55s-30 55-70 55H10z" fill="#1b3f66" stroke="#f3eedd" stroke-width="2"/>
+    <circle cx="165" cy="75" r="34" fill="#f3eedd"/><circle cx="165" cy="75" r="24" fill="#c0392b"/><circle cx="165" cy="75" r="13" fill="#f3eedd"/><circle cx="165" cy="75" r="5" fill="#c0392b"/>
+    <ellipse cx="62" cy="85" rx="32" ry="22" fill="#9aa8b8"/><path d="M34 82l-24 10 26 6z" fill="#7d8b9c"/>
+    <g class="head"><circle cx="92" cy="62" r="13" fill="#9aa8b8"/><path d="M104 60l16 5-16 4z" fill="#ffd23f"/><circle cx="96" cy="58" r="2.5" fill="#111"/></g>
+    <path d="M50 107v14M70 107v14" stroke="#ffd23f" stroke-width="3"/>
+   </svg>
+  </div>
+  <div class="who">
+   <svg viewBox="0 0 100 100" role="img" aria-label="Портрет Б. Ф. Скиннера (рисунок)">
+    <path d="M10 100c0-24 18-34 40-34s40 10 40 34z" fill="#5b4636"/><path d="M40 66l10 12 10-12z" fill="#f3eedd"/>
+    <ellipse cx="50" cy="42" rx="19" ry="23" fill="#f4c9a0"/><path d="M31 36c2-16 36-16 38 0-6-6-12-8-19-8s-13 2-19 8z" fill="#bfc5cc"/>
+    <circle cx="43" cy="43" r="7" fill="none" stroke="#222" stroke-width="2"/><circle cx="57" cy="43" r="7" fill="none" stroke="#222" stroke-width="2"/><path d="M50 43h0" stroke="#222" stroke-width="2"/>
+    <path d="M43 57q7 4 14 0" stroke="#7a4a3a" stroke-width="2" fill="none" stroke-linecap="round"/>
+   </svg>
+   <div><b>Беррес Скиннер</b><span>США, 1943 год</span></div>
+  </div>
+  <h3>Проект «Голубь»</h3>
+  <p>Идея управляемой ракеты, в носу которой сидят голуби. Птицы клюют изображение цели на экране, и клевки направляют снаряд.</p>
+  <div class="more"><p>Голуби на испытаниях работали отлично, но военные не решились доверить им настоящие боевые ракеты. Проект закрыли, а метод дрессировки вошёл в учебники психологии.</p></div>
+  <button class="tg" aria-expanded="false">Интересный факт</button>
+ </article>
+
+ <!-- 3 Bat bomb -->
+ <article class="card">
+  <div class="stage">
+   <svg class="inv" viewBox="0 0 220 150" role="img" aria-label="Летучая мышь с зажигательным зарядом">
+    <circle cx="180" cy="28" r="16" fill="#f3eedd" opacity=".9"/><circle cx="187" cy="24" r="14" fill="#0e2a47"/>
+    <g class="batg">
+     <g class="wing"><path d="M105 60C85 30 50 32 20 48c12 4 18 10 22 20 8-6 20-6 28 2 6-8 18-10 35-10z" fill="#2b2b3a"/></g>
+     <g class="wing"><path d="M115 60c20-30 55-28 85-12-12 4-18 10-22 20-8-6-20-6-28 2-6-8-18-10-35-10z" fill="#2b2b3a"/></g>
+     <ellipse cx="110" cy="66" rx="12" ry="18" fill="#3c3c52"/><circle cx="110" cy="46" r="10" fill="#3c3c52"/><path d="M102 40l-4-12 10 6zM118 40l4-12-10 6z" fill="#3c3c52"/>
+     <circle cx="106" cy="46" r="2" fill="#ffd23f"/><circle cx="114" cy="46" r="2" fill="#ffd23f"/>
+     <rect x="102" y="82" width="16" height="22" rx="4" fill="#c0392b"/><path d="M110 82v-6" stroke="#f3eedd" stroke-width="2"/><circle class="fuse" cx="110" cy="74" r="3.5" fill="#ffd23f"/>
+    </g>
+    <path d="M0 140h220" stroke="#3b6ea3" stroke-width="2"/>
+   </svg>
+  </div>
+  <div class="who">
+   <svg viewBox="0 0 100 100" role="img" aria-label="Портрет Лайтла Адамса (рисунок)">
+    <path d="M10 100c0-24 18-34 40-34s40 10 40 34z" fill="#e8eef5"/><path d="M42 66l8 10 8-10z" fill="#9fb4cc"/>
+    <ellipse cx="50" cy="44" rx="19" ry="22" fill="#f4c9a0"/><path d="M28 30h44c-2-12-12-16-22-16s-20 4-22 16z" fill="#5a5f66"/><rect x="24" y="28" width="52" height="6" rx="3" fill="#444"/>
+    <circle cx="43" cy="46" r="2" fill="#222"/><circle cx="57" cy="46" r="2" fill="#222"/><path d="M43 58q7 3 14 0" stroke="#7a4a3a" stroke-width="2" fill="none" stroke-linecap="round"/>
+   </svg>
+   <div><b>Лайтл Адамс</b><span>США, начало 1940-х</span></div>
+  </div>
+  <h3>Бомба с летучими мышами</h3>
+  <p>Зубной врач предложил цеплять к мышам крошечные зажигательные заряды и выпускать их над городами. Мыши прячутся под крыши, и начинаются пожары.</p>
+  <div class="more"><p>На испытаниях часть мышей разлетелась и подожгла здание на американской авиабазе. После этого идею передали флоту, а потом и вовсе закрыли.</p></div>
+  <button class="tg" aria-expanded="false">Интересный факт</button>
+ </article>
+
+ <!-- 4 Cat piano -->
+ <article class="card">
+  <div class="stage">
+   <svg class="inv" viewBox="0 0 220 150" role="img" aria-label="Кошачье пианино с прыгающими кошками">
+    <rect x="15" y="96" width="190" height="34" rx="4" fill="#f3eedd"/>
+    <path d="M45 96v34M75 96v34M105 96v34M135 96v34M165 96v34" stroke="#555" stroke-width="2"/>
+    <g class="cat"><ellipse cx="42" cy="78" rx="16" ry="14" fill="#d9822b"/><path d="M30 68l2-14 8 8zM54 68l-2-14-8 8z" fill="#d9822b"/><circle cx="37" cy="76" r="2" fill="#111"/><circle cx="47" cy="76" r="2" fill="#111"/><path d="M40 82q2 2 4 0" stroke="#111" fill="none"/></g>
+    <g class="cat"><ellipse cx="90" cy="78" rx="16" ry="14" fill="#8e9aa6"/><path d="M78 68l2-14 8 8zM102 68l-2-14-8 8z" fill="#8e9aa6"/><circle cx="85" cy="76" r="2" fill="#111"/><circle cx="95" cy="76" r="2" fill="#111"/><path d="M88 82q2 2 4 0" stroke="#111" fill="none"/></g>
+    <g class="cat"><ellipse cx="138" cy="78" rx="16" ry="14" fill="#2f2f38"/><path d="M126 68l2-14 8 8zM150 68l-2-14-8 8z" fill="#2f2f38"/><circle cx="133" cy="76" r="2" fill="#ffd23f"/><circle cx="143" cy="76" r="2" fill="#ffd23f"/><path d="M136 82q2 2 4 0" stroke="#eee" fill="none"/></g>
+    <g class="cat"><ellipse cx="186" cy="78" rx="16" ry="14" fill="#f3eedd"/><path d="M174 68l2-14 8 8zM198 68l-2-14-8 8z" fill="#f3eedd"/><circle cx="181" cy="76" r="2" fill="#111"/><circle cx="191" cy="76" r="2" fill="#111"/><path d="M184 82q2 2 4 0" stroke="#111" fill="none"/></g>
+    <text x="70" y="30" fill="#ffd23f" font-size="22">♪</text><text x="130" y="22" fill="#ffd23f" font-size="26">♫</text>
+   </svg>
+  </div>
+  <div class="who">
+   <svg viewBox="0 0 100 100" role="img" aria-label="Портрет Иоганна Райхардта в парике (рисунок)">
+    <path d="M10 100c0-24 18-34 40-34s40 10 40 34z" fill="#7a2e3b"/><path d="M40 66l10 10 10-10z" fill="#f3eedd"/>
+    <path d="M24 30c0-20 52-20 52 0v34c-6-4-8-14-8-24H32c0 10-2 20-8 24z" fill="#e9e4d6"/>
+    <ellipse cx="50" cy="44" rx="16" ry="20" fill="#f4c9a0"/><path d="M30 34c4-14 36-14 40 0-8-8-32-8-40 0z" fill="#e9e4d6"/>
+    <circle cx="44" cy="45" r="2" fill="#222"/><circle cx="56" cy="45" r="2" fill="#222"/><path d="M44 56q6 3 12 0" stroke="#7a4a3a" stroke-width="2" fill="none" stroke-linecap="round"/>
+   </svg>
+   <div><b>Иоганн Райхардт</b><span>Германия, XVIII век (по легенде)</span></div>
+  </div>
+  <h3>Кошачье пианино</h3>
+  <p>Ряд кошек в тесных клетках, каждая настроена на свою ноту. Нажатие клавиши дёргало кошку за хвост, и она мяукала нужным тоном.</p>
+  <div class="more"><p>Историки спорят, строили ли такую машину на самом деле. Но рисунки и описания дошли до нас, и затея вошла в историю как самая жестокая музыка.</p></div>
+  <button class="tg" aria-expanded="false">Интересный факт</button>
+ </article>
+
+ </div>
+</main>
+<footer>Рисунки сделаны как иллюстрации. Изобретатели и изобретения настоящие, детали некоторых историй спорные.</footer>
+<script src="script.js"></script>
+</body>
+</html>
